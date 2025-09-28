@@ -1,0 +1,131 @@
+/* General styling for the whole page */
+body {
+  font-family: 'Courier New', Courier, monospace; /* gives it a digital clock feel */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-color: #f4f4f4;
+  color: #333;
+  transition: all 0.3s ease; /* smooth transition when switching themes */
+}
+
+/* Dark mode styles */
+body.dark-mode {
+  background-color: #000; /* fully black background */
+  color: #fff; /* text turns white */
+}
+
+/* Main stopwatch container */
+.stopwatch-container {
+  text-align: center;
+}
+
+/* Title at the top */
+.title {
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+/* The digital stopwatch display */
+#display {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  background: #000;
+  color: #0f0; /* green digital-style text */
+  padding: 10px 20px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+/* When in dark mode, keep green digits */
+body.dark-mode #display {
+  background: #111;
+  color: #0f0; /* lemon green stays in dark mode */
+}
+
+/* Styling for the control buttons */
+.buttons button {
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #007bff;
+  color: white;
+  transition: 0.3s;
+}
+
+/* Hover effect for buttons */
+.buttons button:hover {
+  background: #0056b3;
+}
+
+/* Theme toggle button */
+#theme-toggle {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #28a745;
+  color: white;
+}
+
+/* Hover effect for theme button */
+#theme-toggle:hover {
+  background: #1e7e34;
+}
+
+/* Lap records styling */
+#laps {
+  margin-top: 20px;
+  list-style: none;
+  padding: 0;
+  max-height: 150px;
+  overflow-y: auto; /* scroll if too many laps */
+}
+
+#laps li {
+  background: #eee;
+  margin: 5px 0;
+  padding: 5px;
+  border-radius: 4px;
+  font-size: 1rem;
+  text-align: left;
+}
+
+body.dark-mode #laps li {
+  background: #222;
+  color: #0f0; /* keep green for laps too */
+}
+
+/* Small screen adjustments */
+@media (max-width: 480px) {
+  #display {
+    font-size: 2rem;
+    padding: 8px 12px;
+    min-width: 180px;
+  }
+
+  .buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+  }
+
+  .buttons button {
+    flex: 1 1 45%;
+    min-width: 120px;
+    padding: 10px;
+  }
+
+  #theme-toggle {
+    width: 100%;
+    margin-top: 10px;
+  }
+}

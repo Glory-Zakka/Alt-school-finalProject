@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Stopwatch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Main container that holds everything -->
+  <div class="stopwatch-container">
+    <h1 class="title">Digital Stopwatch</h1>
+
+    <!-- Display area where the stopwatch time shows -->
+    <!-- aria-live makes it accessible for screen readers -->
+    <div id="display" aria-live="polite">00:00:00.000</div>
+
+    <!-- Buttons section -->
+    <div class="buttons">
+      <button type="button" id="start">Start</button>
+      <button type="button" id="stop">Stop</button>
+      <button type="button" id="reset">Reset</button>
+      <button type="button" id="lap">Lap</button>
+    </div>
+
+    <!-- Lap records will be shown here -->
+    <ul id="laps"></ul>
+
+    <!-- Button to toggle between light mode and dark mode -->
+    <button type="button" id="theme-toggle">🌙 Dark Mode</button>
+  </div>
+
+  <!-- Link to the JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
